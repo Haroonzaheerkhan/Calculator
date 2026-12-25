@@ -6,27 +6,19 @@
   <title>Free Animal Age Calculator – Compare Dog, Cat, Parrot & All Pet Ages with Your Age | MyCalculatorPal</title>
   <meta name="description" content="Easily compare your pet’s age with yours! Our free Animal Age Calculator works for dogs, cats, parrots, hamsters, rabbits, and all other pets. Instant, accurate, and no sign-up required.">
 
-  <!-- ✅ Paste your Google AdSense verification meta tag here -->
+  <!-- Google AdSense verification -->
   <meta name="google-adsense-account" content="ca-pub-8850694506252841">
 
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8850694506252841"
      crossorigin="anonymous"></script>
 
-    <!-- ✅ Add your favicon right here -->
   <link rel="icon" type="image/png" href="/images/favicon.png">
-  
-  <!-- Canonical URL -->
   <link rel="canonical" href="https://mycalculatorpal.com/animal-age-calculator/" />
-
-  <!-- Robots Meta Tag -->
   <meta name="robots" content="index, follow" />
-
-  <!-- Optional SEO Enhancements -->
   <meta name="author" content="MyCalculatorPal">
   <meta name="keywords" content="animal age calculator, pet age calculator, dog age in human years, cat age calculator, convert pet age, animal years to human years">
-  
-   <!-- ✅ Add this line below -->
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@600;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@600;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
 
   <style>
 /* Extra CSS specific to this calculator (main style in style.css handles general styling) */
@@ -52,7 +44,7 @@ header {
   color: #fff;
   box-shadow: 0 2px 10px rgba(0,0,0,0.3);
   position: relative;
-  z-index: 1001; /* keeps header above side ads */
+  z-index: 1001;
 }
 
 header .logo a {
@@ -97,7 +89,7 @@ header nav a:hover {
   font-size: 1.1rem;
   color: #555;
 }
-  
+
 /* Calculator Section */
 .calculator .card {
   background: rgba(255, 255, 255, 0.95);
@@ -110,7 +102,8 @@ header nav a:hover {
   box-shadow: 0 0 20px rgba(0, 188, 212, 0.2);
   transition: all 0.3s ease;
 }
-  .calculator .card:hover {
+
+.calculator .card:hover {
   box-shadow: 0 0 25px rgba(0, 188, 212, 0.35);
   transform: translateY(-3px);
 }
@@ -136,7 +129,7 @@ header nav a:hover {
   box-sizing: border-box;
 }
 
-  .calc-inputs .input-field:focus {
+.calc-inputs .input-field:focus {
   border: 1px solid #00bcd4;
   outline: none;
 }
@@ -144,7 +137,7 @@ header nav a:hover {
 .calculate-btn {
   width: 100%;
   padding: 14px 20px;
-   background: linear-gradient(90deg, #00bcd4, #0097a7);
+  background: linear-gradient(90deg, #00bcd4, #0097a7);
   color: #fff;
   border: none;
   border-radius: 8px;
@@ -210,7 +203,7 @@ header nav a:hover {
   100% { transform: rotate(360deg); }
 }
 
-/* Ad Banners (inline, in-page) */
+/* Ad Banners */
 .ad-banner {
   text-align: center;
   padding: 25px 0;
@@ -226,13 +219,13 @@ header nav a:hover {
   border-radius: 12px;
 }
 
-/* ✅ Side Ads (fixed on desktop) */
+/* Side Ads */
 .side-ad {
   position: fixed;
-  top: 80px; /* below header */
-  width: auto; /* let AdSense control width */
-  max-width: 160px; /* standard skyscraper */
-  min-height: 600px; /* standard height */
+  top: 80px;
+  width: auto;
+  max-width: 160px;
+  min-height: 600px;
   display: flex;
   justify-content: center;
   align-items: flex-start;
@@ -321,23 +314,14 @@ header nav a:hover {
 /* Footer */
 footer {
   text-align: center;
-  padding: 20px;
-  background: #000;
-  color: #fff;
-  font-size: 0.85rem;
-  position: relative;
-  z-index: 1001; /* keep above ads */
-}
-
-/* Footer */
-footer {
-  text-align: center;
   padding: 25px;
   background: #0a0a0a;
   color: #fff;
   font-size: 0.9rem;
   letter-spacing: 0.3px;
   box-shadow: 0 -2px 10px rgba(0,0,0,0.3);
+  position: relative;
+  z-index: 1001;
 }
 
 footer nav a {
@@ -351,7 +335,7 @@ footer nav a:hover {
   color: #00bcd4;
   text-shadow: 0 0 6px #00bcd4;
 }
-  
+
 /* Hide hamburger in desktop */
 .hamburger {
   display: none;
@@ -405,7 +389,6 @@ footer nav a:hover {
     overflow-x: hidden;
   }
 
-  /* ✅ Hide side ads on mobile */
   .side-ad {
     display: none !important;
   }
@@ -456,30 +439,23 @@ footer nav a:hover {
   box-shadow: 0 0 15px rgba(0, 188, 212, 0.6);
 }
 
-/* 🚫 TEMPORARY — Hide ALL ads until AdSense is approved */
+/* Hide ads until AdSense is approved */
 .ad-banner,
 .side-ad {
   display: none !important;
 }
-/* ✅ Delete the block above when AdSense is ready */
 </style>
-  
+
 <!-- Header -->
 <header>
   <div class="logo"><a href="https://mycalculatorpal.com/">MyCalculatorPal</a></div>
   <nav id="nav-menu">
-
-    <!-- Desktop Dark Mode Toggle (before Home) -->
     <button id="darkModeToggle" class="desktop-toggle">🌙</button>
-    
     <a href="https://mycalculatorpal.com/">Home</a>
     <a href="https://mycalculatorpal.com/about.html">About</a>
     <a href="https://mycalculatorpal.com/contact.html">Contact</a>
   </nav>
-
-   <!-- Mobile Dark Mode Toggle first -->
   <button id="darkModeToggleMobile" class="mobile-toggle">🌙</button>
-  
   <div class="hamburger" id="hamburger">☰</div>
 </header>
 
@@ -491,7 +467,6 @@ footer nav a:hover {
   <div class="ad-placeholder">[Right Ad]</div>
 </div>
 
-<!-- Wrap main content -->
 <div class="page-content">
 
   <!-- Hero -->
@@ -502,11 +477,8 @@ footer nav a:hover {
 
   <!-- Calculator Section -->
   <section class="calculator">
-
-    <!-- Spinner (Initially Hidden) -->
     <div id="spinner"></div>
 
-    <!-- Results Box (Initially Hidden) -->
     <div class="card calc-results" id="results" style="display:none;">
       <h2>Results</h2>
       <p id="animalAge">Animal’s Age in Human Years: </p>
@@ -514,7 +486,6 @@ footer nav a:hover {
       <p id="lived">Equivalent Time Lived: </p>
     </div>
 
-    <!-- Calculator Card -->
     <div class="card calc-inputs">
       <label for="animal">Select Animal:</label>
       <select id="animal" class="input-field">
@@ -540,510 +511,381 @@ footer nav a:hover {
     </div>
   </section>
 
-  <!-- AdSense Banner (After Results) -->
+  <!-- AdSense Banner -->
   <section class="ad-banner">
     <div class="ad-placeholder">[Ad Banner Here]</div>
   </section>
 
-<!-- Final Blog Section (Full Content + Shop Buttons) -->
-<section class="blog">
-  <style>
-    .blog a {
-      color: #333; /* darker text */
-      font-weight: bold;
-      text-decoration: underline;
-    }
-    .blog a:hover {
-      color: #ff6600; /* orange hover */
-    }
-    .highlighted {
-      background-color: #fff3cd; /* soft yellow highlight */
-      transition: background-color 1.5s ease;
-    }
-    .product-box {
-      text-align: center;
-      margin: 20px 0;
-    }
-    .product-box img {
-      max-width: 200px;
-      height: auto;
-      border-radius: 8px;
-      box-shadow: 0 2px 6px rgba(0,0,0,0.15);
-    }
-    .shop-btn {
-      display: inline-block;
-      margin-top: 10px;
-      padding: 8px 16px;
-      background: linear-gradient(90deg, #00bcd4, #0097a7);
-      color: #fff;
-      text-decoration: none;
-      font-weight: bold;
-      border-radius: 6px;
-      transition: background-color 0.3s ease;
-    }
-    .shop-btn:hover {
-     background: linear-gradient(90deg, #0097a7, #007c91);
-     box-shadow: 0 0 20px rgba(0, 188, 212, 0.6);
-     transform: translateY(-2px);
-    }
-  </style>
+  <!-- Pet Age Information Section -->
+  <section class="blog">
+    <style>
+      .blog a {
+        color: #333;
+        font-weight: bold;
+        text-decoration: underline;
+      }
 
-  <h2 id="blog-title">Discover How Old Your Dog, Cat, or Pet Really Is – And How to Keep Them Happy and Healthy</h2>
+      .blog a:hover {
+        color: #ff6600;
+      }
 
-  <p>Have you ever wondered how old your dog, cat, or other pets are in human years? Or maybe you're struggling to find the <a href="#best-dog-food-sensitive-stomach">best dog food for sensitive stomachs</a>, <a href="#best-cat-food-sensitive-stomach">best cat food for sensitive stomachs</a>, or <a href="#best-hamster-cages">safe hamster cages</a>? Understanding your pet’s age and needs is the first step to keeping them healthy, happy, and full of life.</p>
+      .highlighted {
+        background-color: #fff3cd;
+        transition: background-color 1.5s ease;
+      }
+    </style>
 
-  <!-- Table of Contents -->
-  <nav class="toc" aria-label="Article table of contents">
-    <h3>Quick Navigation</h3>
+    <h2 id="blog-title">Discover How Old Your Dog, Cat, or Pet Really Is – And How to Keep Them Happy and Healthy</h2>
+
+    <p>Have you ever wondered how old your dog, cat, or other pets are in human years? Understanding your pet’s age and needs is the first step to keeping them healthy, happy, and full of life.</p>
+
+    <!-- Table of Contents -->
+    <nav class="toc" aria-label="Article table of contents">
+      <h3>Quick Navigation</h3>
+      <ul>
+        <li><a href="#dog-age-human">How Old Is Your Dog in Human Years?</a></li>
+        <li><a href="#dog-years-why">Dog Years in Human Years: Why It Matters</a></li>
+        <li><a href="#best-chew-toys">Choosing the Best Chew Toys for Dogs</a></li>
+        <li><a href="#best-dog-food-sensitive-stomach">Best Dog Food for Sensitive Stomach</a></li>
+        <li><a href="#cat-lifespan">How Long Do Domestic Cats Live?</a></li>
+        <li><a href="#cat-age-human">1 Cat Year to Human Years</a></li>
+        <li><a href="#best-cat-food-sensitive-stomach">Best Cat Food for Sensitive Stomach</a></li>
+        <li><a href="#small-pets">Small Pets: Hamsters, Rabbits, and Beyond</a></li>
+        <li><a href="#hamster-age">Hamster Age Calculator & Charts</a></li>
+        <li><a href="#best-hamster-cages">Best Hamster Cages</a></li>
+        <li><a href="#best-toys">Best Toys for Cats, Dogs, and Small Pets</a></li>
+        <li><a href="#best-dog-treats">Best Dog Treats</a></li>
+        <li><a href="#best-cat-accessories">Most Popular Cat Accessories</a></li>
+        <li><a href="#best-foods">Feeding Your Furry and Feathered Friends</a></li>
+        <li><a href="#age-comparisons">Dog to Human Age, Cat to Human Age, & Other Pet Age Comparisons</a></li>
+        <li><a href="#conclusion">Conclusion</a></li>
+      </ul>
+    </nav>
+
+    <h3 id="dog-age-human">How Old Is Your Dog in Human Years? Understanding Dog Years</h3>
+    <p>Most pet owners ask: <em>“How old is a dog in human years?”</em> The truth is, dogs age differently depending on their breed and size. A common method is the dog to human age comparison, where smaller breeds tend to live longer than larger ones.</p>
+    <p>Knowing your dog’s age in human terms can help you:</p>
     <ul>
-      <li><a href="#dog-age-human">How Old Is Your Dog in Human Years?</a></li>
-      <li><a href="#dog-years-why">Dog Years in Human Years: Why It Matters</a></li>
-      <li><a href="#best-chew-toys">Choosing the Best Chew Toys for Dogs</a></li>
-      <li><a href="#best-dog-food-sensitive-stomach">Best Dog Food for Sensitive Stomach</a></li>
-      <li><a href="#cat-lifespan">How Long Do Domestic Cats Live?</a></li>
-      <li><a href="#cat-age-human">1 Cat Year to Human Years</a></li>
-      <li><a href="#best-cat-food-sensitive-stomach">Best Cat Food for Sensitive Stomach</a></li>
-      <li><a href="#small-pets">Small Pets: Hamsters, Rabbits, and Beyond</a></li>
-      <li><a href="#hamster-age">Hamster Age Calculator & Charts</a></li>
-      <li><a href="#best-hamster-cages">Best Hamster Cages</a></li>
-      <li><a href="#best-toys">Best Toys for Cats, Dogs, and Small Pets</a></li>
-      <li><a href="#best-dog-treats">Best Dog Treats</a></li>
-      <li><a href="#best-cat-accessories">Most Popular Cat Accessories</a></li>
-      <li><a href="#best-foods">Feeding Your Furry and Feathered Friends</a></li>
-      <li><a href="#age-comparisons">Dog to Human Age, Cat to Human Age, & Other Pet Age Comparisons</a></li>
-      <li><a href="#conclusion">Conclusion</a></li>
+      <li>Monitor health milestones</li>
+      <li>Adjust diet and nutrition</li>
+      <li>Choose age-appropriate toys and activities</li>
     </ul>
-  </nav>
 
-  <h3 id="dog-age-human">How Old Is Your Dog in Human Years? Understanding Dog Years</h3>
-  <p>Most pet owners ask: <em>“How old is a dog in human years?”</em> The truth is, dogs age differently depending on their breed and size. A common method is the dog to human age comparison, where smaller breeds tend to live longer than larger ones.</p>
-  <p>Knowing your dog’s age in human terms can help you:</p>
-  <ul>
-    <li>Monitor health milestones</li>
-    <li>Adjust diet and nutrition</li>
-    <li>Choose age-appropriate toys and activities</li>
-  </ul>
+    <h3 id="dog-years-why">Dog Years in Human Years: Why It Matters</h3>
+    <p>Calculating dog years in human years isn’t just a fun fact—it’s vital for your pet’s health. For example, a 7-year-old dog might be equivalent to a 45-year-old human. Understanding this helps you provide the right food, exercise, and veterinary care.</p>
 
-  <h3 id="dog-years-why">Dog Years in Human Years: Why It Matters</h3>
-  <p>Calculating dog years in human years isn’t just a fun fact—it’s vital for your pet’s health. For example, a 7-year-old dog might be equivalent to a 45-year-old human. Understanding this helps you provide the right food, exercise, and veterinary care.</p>
-  <div class="product-box">
- <img src="../images/dogvit2.jpg" alt="Dog Allergy Relief- Dog Itching Skin Relief">
-    <br>
-    <a href="https://amzn.to/4nN0KXE" class="shop-btn" target="_blank">Shop Now</a>
-  </div>
+    <h3 id="best-dog-food-sensitive-stomach">Best Dog Food for Sensitive Stomach</h3>
+    <p>Some dogs have sensitive stomachs that require special diets. Choosing the right food can improve digestion, reduce bloating, and increase energy levels.</p>
 
-  <h3 id="best-dog-food-sensitive-stomach">Best Dog Food for Sensitive Stomach</h3>
-  <p>Some dogs have sensitive stomachs that require special diets. Choosing the right food can improve digestion, reduce bloating, and increase energy levels.</p>
-  <div class="product-box">
-     <img src="../images/dogsen.jpg" alt="Sensitive Stomach Dog Food">
-    <br>
-    <a href="https://amzn.to/3WbrViX" class="shop-btn" target="_blank">Shop Now</a>
-  </div>
+    <h3 id="best-chew-toys">Choosing the Best Chew Toys for Dogs</h3>
+    <p>Chew toys aren’t just for fun—they promote dental health, relieve boredom, and reduce anxiety. Pet parents often wonder, <em>“what are the best chew toys for dogs?”</em> Look for durable, safe toys that match your dog’s size and chewing strength.</p>
 
-  <h3 id="best-chew-toys">Choosing the Best Chew Toys for Dogs</h3>
-  <p>Chew toys aren’t just for fun—they promote dental health, relieve boredom, and reduce anxiety. Pet parents often wonder, <em>“what are the best chew toys for dogs?”</em> Look for durable, safe toys that match your dog’s size and chewing strength.</p>
-  <div class="product-box">
-      <img src="../images/dogchew.jpg" alt="Durable Chew Toys">
-    <br>
-    <a href="https://amzn.to/4nBOEAT" class="shop-btn" target="_blank">Shop Now</a>
-  </div>
+    <h3 id="cat-lifespan">How Long Do Domestic Cats Live? Understanding Cat Lifespan</h3>
+    <p>Cats are mysterious, elegant, and affectionate companions. But how long do domestic cats live? On average, indoor cats live 12–16 years, while some can reach over 20 years! Knowing your cat’s age in cat years to human years can guide feeding, grooming, and activity decisions.</p>
 
-  <h3 id="cat-lifespan">How Long Do Domestic Cats Live? Understanding Cat Lifespan</h3>
-  <p>Cats are mysterious, elegant, and affectionate companions. But how long do domestic cats live? On average, indoor cats live 12–16 years, while some can reach over 20 years! Knowing your cat’s age in cat years to human years can guide feeding, grooming, and activity decisions.</p>
-  <div class="product-box">
-     <img src="../images/catgroom.jpg" alt="Cat groomings">
-    <br>
-    <a href="https://amzn.to/46DzfsA" class="shop-btn" target="_blank">Shop Now</a>
-  </div>
+    <h3 id="cat-age-human">1 Cat Year to Human Years: Decoding Cat Age</h3>
+    <p>Ever wondered how to convert 1 cat year to human years? A general guide:</p>
+    <ul>
+      <li>First 2 years = ~24 human years</li>
+      <li>Each additional year = ~4 human years</li>
+    </ul>
+    <p>This helps you understand your cat’s behavior and health needs at different life stages.</p>
 
-  <h3 id="cat-age-human">1 Cat Year to Human Years: Decoding Cat Age</h3>
-  <p>Ever wondered how to convert 1 cat year to human years? A general guide:</p>
-  <ul>
-    <li>First 2 years = ~24 human years</li>
-    <li>Each additional year = ~4 human years</li>
-  </ul>
-  <p>This helps you understand your cat’s behavior and health needs at different life stages.</p>
-  <div class="product-box">
-     <img src="../images/cathome.jpg" alt="cathouse">
-    <br>
-    <a href="https://amzn.to/42hqJOJ" class="shop-btn" target="_blank">Shop Now</a>
-  </div>
+    <h3 id="best-cat-food-sensitive-stomach">Best Cat Food for Sensitive Stomach</h3>
+    <p>Cats with sensitive digestion need special diets. We recommend cat foods that use gentle proteins and low-irritant ingredients.</p>
 
-  <h3 id="best-cat-food-sensitive-stomach">Best Cat Food for Sensitive Stomach</h3>
-  <p>Cats with sensitive digestion need special diets. We recommend cat foods that use gentle proteins and low-irritant ingredients.</p>
-  <div class="product-box">
-     <img src="../images/catsen.jpg" alt="Sensitive Stomach Cat Food">
-    <br>
-    <a href="https://amzn.to/4mBK1W3" class="shop-btn" target="_blank">Shop Now</a>
-  </div>
+    <h3 id="small-pets">Small Pets: Hamsters, Rabbits, and Beyond</h3>
+    <p>Not only dogs and cats deserve attention—small pets like hamsters, rabbits, and birds have unique needs. Curious about <em>“hamster age to human years”</em> or <em>“2 year old hamster in human years”</em>? Understanding these conversions helps you care for them properly.</p>
+    <ul>
+      <li><strong>Hamsters:</strong> Syrian and dwarf hamsters age fast—1 month = roughly 2–3 human years.</li>
+      <li><strong>Rabbits:</strong> Most domestic rabbits live 8–12 years.</li>
+      <li><strong>Parrots &amp; Birds:</strong> Some parrots live over 50 years!</li>
+    </ul>
 
-  <h3 id="small-pets">Small Pets: Hamsters, Rabbits, and Beyond</h3>
-  <p>Not only dogs and cats deserve attention—small pets like hamsters, rabbits, and birds have unique needs. Curious about <em>“hamster age to human years”</em> or <em>“2 year old hamster in human years”</em>? Understanding these conversions helps you care for them properly.</p>
-  <ul>
-    <li><strong>Hamsters:</strong> Syrian and dwarf hamsters age fast—1 month = roughly 2–3 human years.</li>
-    <li><strong>Rabbits:</strong> Most domestic rabbits live 8–12 years.</li>
-    <li><strong>Parrots &amp; Birds:</strong> Some parrots live over 50 years!</li>
-  </ul>
-  <div class="product-box">
-     <img src="../images/hams1.jpg" alt="Hamster Toys, Bedding & Food">
-    <br>
-    <a href="https://amzn.to/4ofBCZZ" class="shop-btn" target="_blank">Shop Now</a>
-  </div>
-  <div class="product-box">
-     <img src="../images/rabs1.jpg" alt="Rabbit Chew Toys & Food">
-    <br>
-    <a href="https://amzn.to/3VIqoAR" class="shop-btn" target="_blank">Shop Now</a>
-  </div>
-   <div class="product-box">
-     <img src="../images/rabs2.jpg" alt="Rabbit Chew Toys & Food">
-    <br>
-    <a href="https://amzn.to/3IIpDEP" class="shop-btn" target="_blank">Shop Now</a>
-  </div>
-  <div class="product-box">
-     <img src="../images/parrot.jpg" alt="Parrot Perches & Toys">
-    <br>
-    <a href="https://amzn.to/3WcmDUj" class="shop-btn" target="_blank">Shop Now</a>
-  </div>
+    <h3 id="hamster-age">Hamster Age Calculator & Charts</h3>
+    <p>Wondering how old your hamster is in human years? You can find resources like:</p>
+    <ul>
+      <li>Hamster age to human years calculator</li>
+      <li>Dwarf hamster age to human years charts</li>
+      <li>1-year-old hamster in human years guide</li>
+    </ul>
 
-  <h3 id="hamster-age">Hamster Age Calculator & Charts</h3>
-  <p>Wondering how old your hamster is in human years? You can find resources like:</p>
-  <ul>
-    <li>Hamster age to human years calculator</li>
-    <li>Dwarf hamster age to human years charts</li>
-    <li>1-year-old hamster in human years guide</li>
-  </ul>
-  <div class="product-box">
-     <img src="../images/hams3.jpg" alt="Hamster Cage Accessories">
-    <br>
-    <a href="https://amzn.to/46F3Q96" class="shop-btn" target="_blank">Shop Now</a>
-  </div>
+    <h3 id="best-hamster-cages">Best Hamster Cages</h3>
+    <p>Hamsters thrive best in cages that are spacious, safe, and easy to clean.</p>
 
-  <h3 id="best-hamster-cages">Best Hamster Cages</h3>
-  <p>Hamsters thrive best in cages that are spacious, safe, and easy to clean. Our guide covers the top cages available online.</p>
-  <div class="product-box">
-     <img src="../images/hammy.jpg" alt="Best Hamster Cages">
-    <br>
-    <a href="https://amzn.to/46NRP1b" class="shop-btn" target="_blank">Shop Now</a>
-  </div>
+    <h3 id="best-toys">Best Toys for Cats, Dogs, and Small Pets: Keeping Them Active</h3>
+    <p>Playtime is essential for all pets. Toys provide mental stimulation, prevent destructive behavior, and strengthen your bond.</p>
+    <ul>
+      <li>Dogs: Chew toys, puzzle toys, fetch toys</li>
+      <li>Cats: Catnip toys, interactive laser toys, scratching posts</li>
+      <li>Hamsters &amp; Small Pets: Wheels, tunnels, chew sticks</li>
+    </ul>
 
-  <h3 id="best-toys">Best Toys for Cats, Dogs, and Small Pets: Keeping Them Active</h3>
-  <p>Playtime is essential for all pets. Toys provide mental stimulation, prevent destructive behavior, and strengthen your bond.</p>
-  <ul>
-    <li>Dogs: Chew toys, puzzle toys, fetch toys</li>
-    <li>Cats: Catnip toys, interactive laser toys, scratching posts</li>
-    <li>Hamsters &amp; Small Pets: Wheels, tunnels, chew sticks</li>
-  </ul>
-  <div class="product-box">
-     <img src="../images/cattoy.jpg" alt="Fun Toys for All Pets">
-    <br>
-    <a href="https://amzn.to/3VCdK6t" class="shop-btn" target="_blank">Shop Now</a>
-  </div>
-  <div class="product-box">
-     <img src="../images/dogtoy.jpg" alt="Fun Toys for All Pets">
-    <br>
-    <a href="https://amzn.to/3KnzoZP" class="shop-btn" target="_blank">Shop Now</a>
-  </div>
-  <div class="product-box">
-     <img src="../images/cattoy2.jpg" alt="Fun Toys for All Pets">
-    <br>
-    <a href="https://amzn.to/486ClI0" class="shop-btn" target="_blank">Shop Now</a>
-  </div>
-  <div class="product-box">
-     <img src="../images/doghomee.jpg" alt="Fun Toys for All Pets">
-    <br>
-    <a href="https://amzn.to/3Wcie3I" class="shop-btn" target="_blank">Shop Now</a>
-  </div>
-   <div class="product-box">
-     <img src="../images/catscratch.jpg" alt="Fun Toys for All Pets">
-    <br>
-    <a href="https://amzn.to/46Kgtjq" class="shop-btn" target="_blank">Shop Now</a>
-  </div>
+    <h3 id="best-dog-treats">Best Dog Treats</h3>
+    <p>Healthy treats reward good behavior while keeping your dog fit. Look for low-fat, protein-rich options.</p>
 
-  <h3 id="best-dog-treats">Best Dog Treats</h3>
-  <p>Healthy treats reward good behavior while keeping your dog fit. Look for low-fat, protein-rich options.</p>
-  <div class="product-box">
-     <img src="../images/dogt.jpg" alt="Healthy Dog Treats">
-    <br>
-    <a href="https://amzn.to/3IBmM0E" class="shop-btn" target="_blank">Shop Now</a>
-  </div>
+    <h3 id="best-cat-accessories">Most Popular Cat Accessories</h3>
+    <p>Cat owners love accessories that keep their feline friends entertained and comfortable. From climbing trees to cozy beds, we’ve listed the most popular picks.</p>
 
-  <h3 id="best-cat-accessories">Most Popular Cat Accessories</h3>
-  <p>Cat owners love accessories that keep their feline friends entertained and comfortable. From climbing trees to cozy beds, we’ve listed the most popular picks.</p>
-  <div class="product-box">
-     <img src="../images/catwater.jpg" alt="Cat Accessories">
-    <br>
-    <a href="https://amzn.to/4pHVSF7" class="shop-btn" target="_blank">Shop Now</a>
-  </div>
+    <h3 id="best-foods">Feeding Your Furry and Feathered Friends: Sensitive Stomachs Made Simple</h3>
+    <p>Pets with sensitive stomachs need special attention. Choosing the right food can prevent digestive issues and keep them happy.</p>
+    <ul>
+      <li>Dogs: Best dog food for sensitive stomach</li>
+      <li>Cats: Best cat food for sensitive stomach</li>
+      <li>Small pets: Nutritious pellets, fresh vegetables, and clean water</li>
+    </ul>
 
-  <h3 id="best-foods">Feeding Your Furry and Feathered Friends: Sensitive Stomachs Made Simple</h3>
-  <p>Pets with sensitive stomachs need special attention. Choosing the right food can prevent digestive issues and keep them happy.</p>
-  <ul>
-    <li>Dogs: <a href="#best-dog-food-sensitive-stomach">Best dog food for sensitive stomach</a></li>
-    <li>Cats: <a href="#best-cat-food-sensitive-stomach">Best cat food for sensitive stomach</a></li>
-    <li>Small pets: Nutritious pellets, fresh vegetables, and clean water</li>
-  </ul>
-  <div class="product-box">
-     <img src="../images/rfood.jpg" alt="Hamster & Rabbit Food">
-    <br>
-    <a href="https://amzn.to/48GTisB" class="shop-btn" target="_blank">Shop Now</a>
-  </div>
+    <h3 id="age-comparisons">Dog to Human Age, Cat to Human Age, & Other Pet Age Comparisons</h3>
+    <p>Understanding your pet’s age in human years isn’t just curiosity—it’s crucial for:</p>
+    <ul>
+      <li>Proper nutrition planning</li>
+      <li>Preventive healthcare</li>
+      <li>Selecting age-appropriate toys and activities</li>
+    </ul>
 
-  <h3 id="age-comparisons">Dog to Human Age, Cat to Human Age, & Other Pet Age Comparisons</h3>
-  <p>Understanding your pet’s age in human years isn’t just curiosity—it’s crucial for:</p>
-  <ul>
-    <li>Proper nutrition planning</li>
-    <li>Preventive healthcare</li>
-    <li>Selecting age-appropriate toys and activities</li>
-  </ul>
-  <div class="product-box">
-     <img src="../images/dctoy.jpg" alt="Age-Appropriate Toys">
-    <br>
-    <a href="https://amzn.to/46tuyCT" class="shop-btn" target="_blank">Shop Now</a>
-  </div>
-
-  <h3 id="conclusion">Conclusion: Happy, Healthy Pets Start with Understanding Their Age</h3>
-  <p>Whether it’s a playful puppy, a mischievous kitten, a hamster, or a senior parrot, knowing your pet’s age and needs helps you provide a longer, healthier, and more fulfilling life. Combine this knowledge with the right toys, food, and accessories, and your pets will thrive for years to come!</p>
- </section>
-
-<!-- Smooth Scroll + Highlight Script -->
-<script>
-  document.querySelectorAll('.blog a').forEach(link => {
-    link.addEventListener('click', function(e) {
-      const targetId = this.getAttribute('href').substring(1);
-      const target = document.getElementById(targetId);
-      if (target) {
-        e.preventDefault();
-        target.scrollIntoView({ behavior: 'smooth', block: 'center' });
-        target.classList.add('highlighted');
-        setTimeout(() => target.classList.remove('highlighted'), 1500);
-      }
-    });
-  });
-</script>
-
- <!-- Quick FAQs -->
-<section class="faqs">
-  <h2>Quick FAQs</h2>
-  <style>
-    .faqs a {
-      color: #333; /* darker text */
-      font-weight: bold;
-      text-decoration: underline;
-    }
-    .faqs a:hover {
-      color: #ff6600; /* orange hover */
-    }
-    /* Highlight effect when jumping */
-    .highlighted {
-      background-color: #fff3cd; /* soft yellow */
-      transition: background-color 1.5s ease;
-    }
-  </style>
-
-  <div class="faq-list">
-
-    <div class="faq-item">
-      <button class="faq-question">What is the best dog food for sensitive stomachs?</button>
-      <div class="faq-answer" style="display:none;">
-        <p>You can check our detailed guide on <a href="#best-dog-food-sensitive-stomach">best dog food for sensitive stomachs</a> where we review top vet-approved options.</p>
-      </div>
-    </div>
-
-    <div class="faq-item">
-      <button class="faq-question">Which toys are best for cats?</button>
-      <div class="faq-answer" style="display:none;">
-        <p>We’ve listed the <a href="#best-toys">best cat toys</a> to keep your feline active, entertained, and healthy.</p>
-      </div>
-    </div>
-
-    <div class="faq-item">
-      <button class="faq-question">What is the safest hamster cage setup?</button>
-      <div class="faq-answer" style="display:none;">
-        <p>Our guide on <a href="#best-hamster-cages">best hamster cages</a> highlights safe, spacious, and easy-to-clean cages for hamsters.</p>
-      </div>
-    </div>
-
-    <div class="faq-item">
-      <button class="faq-question">How can I calculate my dog’s age in human years?</button>
-      <div class="faq-answer" style="display:none;">
-        <p>See our <a href="#dog-age-human">dog age in human years guide</a> to instantly convert your dog’s years into human years.</p>
-      </div>
-    </div>
-
-    <div class="faq-item">
-      <button class="faq-question">What is the best food for senior cats?</button>
-      <div class="faq-answer" style="display:none;">
-        <p>See our recommendations for <a href="#best-cat-food-sensitive-stomach">best food for senior cats</a> to keep your older cats healthy and energetic.</p>
-      </div>
-    </div>
-
-    <div class="faq-item">
-      <button class="faq-question">Are there toys suitable for small dogs?</button>
-      <div class="faq-answer" style="display:none;">
-        <p>We cover the <a href="#best-chew-toys">best toys for small dogs</a> that are safe, durable, and fun.</p>
-      </div>
-    </div>
-
-    <div class="faq-item">
-      <button class="faq-question">What should I feed my hamster for a balanced diet?</button>
-      <div class="faq-answer" style="display:none;">
-        <p>Our article on <a href="#best-foods">best hamster food</a> lists safe pellets, seeds, and snacks to ensure a balanced diet.</p>
-      </div>
-    </div>
-
-    <div class="faq-item">
-      <button class="faq-question">How do I choose the right pet accessories?</button>
-      <div class="faq-answer" style="display:none;">
-        <p>We’ve compiled a list of <a href="#best-toys">essential pet toys & accessories</a> for dogs, cats, and small pets.</p>
-      </div>
-    </div>
-
-    <div class="faq-item">
-      <button class="faq-question">Which treats are healthiest for dogs?</button>
-      <div class="faq-answer" style="display:none;">
-        <p>Check out our guide to <a href="#best-dog-treats">best dog treats</a> that are tasty yet healthy for your pup.</p>
-      </div>
-    </div>
-
-    <div class="faq-item">
-      <button class="faq-question">What are the most popular cat accessories?</button>
-      <div class="faq-answer" style="display:none;">
-        <p>Explore our list of <a href="#best-cat-accessories">most popular cat accessories</a> loved by cat owners worldwide.</p>
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<!-- Smooth Scroll + Highlight Script -->
-<script>
-  document.querySelectorAll('.faqs a').forEach(link => {
-    link.addEventListener('click', function(e) {
-      const targetId = this.getAttribute('href').substring(1);
-      const target = document.getElementById(targetId);
-      if (target) {
-        e.preventDefault();
-        target.scrollIntoView({ behavior: 'smooth', block: 'center' });
-        target.classList.add('highlighted');
-        setTimeout(() => target.classList.remove('highlighted'), 1500);
-      }
-    });
-  });
-</script>
-
-<!-- FAQ Schema for Google Rich Results -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "What is the best dog food for sensitive stomachs?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Check our guide on best dog food for sensitive stomachs with top vet-approved options."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Which toys are best for cats?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "We list the best cat toys to keep your cat active, entertained, and healthy."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What is the safest hamster cage setup?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "See our guide on best hamster cages highlighting safe and easy-to-clean cages."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How can I calculate my dog’s age in human years?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "See our dog age in human years guide to instantly convert dog years into human years."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What is the best food for senior cats?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "See our recommendations for the best senior cat food to keep older cats healthy."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Are there toys suitable for small dogs?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Check our guide on best toys for small dogs that are safe, durable, and fun."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What should I feed my hamster for a balanced diet?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Read our article on best hamster food listing safe pellets, seeds, and snacks."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How do I choose the right pet accessories?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "See our list of essential pet toys & accessories for dogs, cats, and small pets."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Which treats are healthiest for dogs?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Check our best dog treats guide for tasty yet healthy snacks."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What are the most popular cat accessories?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Explore our list of most popular cat accessories loved by cat owners."
-      }
-    }
-  ]
-}
-</script>
+    <h3 id="conclusion">Conclusion: Happy, Healthy Pets Start with Understanding Their Age</h3>
+    <p>Whether it’s a playful puppy, a mischievous kitten, a hamster, or a senior parrot, knowing your pet’s age and needs helps you provide a longer, healthier, and more fulfilling life. Combine this knowledge with the right toys, food, and accessories, and your pets will thrive for years to come!</p>
   </section>
 
-   <!-- ✅ Related Calculators Section -->
-<section class="related-calculators">
-  <h2>Related Calculators</h2>
-  <div class="related-links">
-     <a href="/age-calculator/">Age Calculator</a>
-    <a href="/bmi-health-calculator/">BMI Health Calculator</a>
-    <a href="/calorie-calculator/">Calorie Calculator</a>
-    <a href="/ti84-calculator/Index.html">TI 84 Calculator</a>
-  </div>
-</section>
+  <!-- Smooth Scroll + Highlight Script -->
+  <script>
+    document.querySelectorAll('.blog a').forEach(link => {
+      link.addEventListener('click', function(e) {
+        const targetId = this.getAttribute('href').substring(1);
+        const target = document.getElementById(targetId);
+        if (target) {
+          e.preventDefault();
+          target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          target.classList.add('highlighted');
+          setTimeout(() => target.classList.remove('highlighted'), 1500);
+        }
+      });
+    });
+  </script>
+
+  <!-- Quick FAQs -->
+  <section class="faqs">
+    <h2>Quick FAQs</h2>
+    <style>
+      .faqs a {
+        color: #333;
+        font-weight: bold;
+        text-decoration: underline;
+      }
+
+      .faqs a:hover {
+        color: #ff6600;
+      }
+
+      .highlighted {
+        background-color: #fff3cd;
+        transition: background-color 1.5s ease;
+      }
+    </style>
+
+    <div class="faq-list">
+
+      <div class="faq-item">
+        <button class="faq-question">What is the best dog food for sensitive stomachs?</button>
+        <div class="faq-answer" style="display:none;">
+          <p>You can check our detailed guide on best dog food for sensitive stomachs where we review top vet-approved options.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">Which toys are best for cats?</button>
+        <div class="faq-answer" style="display:none;">
+          <p>We’ve listed the best cat toys to keep your feline active, entertained, and healthy.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">What is the safest hamster cage setup?</button>
+        <div class="faq-answer" style="display:none;">
+          <p>Our guide on best hamster cages highlights safe, spacious, and easy-to-clean cages for hamsters.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">How can I calculate my dog’s age in human years?</button>
+        <div class="faq-answer" style="display:none;">
+          <p>See our dog age in human years guide to instantly convert your dog’s years into human years.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">What is the best food for senior cats?</button>
+        <div class="faq-answer" style="display:none;">
+          <p>See our recommendations for best food for senior cats to keep your older cats healthy and energetic.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">Are there toys suitable for small dogs?</button>
+        <div class="faq-answer" style="display:none;">
+          <p>We cover the best toys for small dogs that are safe, durable, and fun.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">What should I feed my hamster for a balanced diet?</button>
+        <div class="faq-answer" style="display:none;">
+          <p>Our article on best hamster food lists safe pellets, seeds, and snacks to ensure a balanced diet.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">How do I choose the right pet accessories?</button>
+        <div class="faq-answer" style="display:none;">
+          <p>We’ve compiled a list of essential pet toys & accessories for dogs, cats, and small pets.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">Which treats are healthiest for dogs?</button>
+        <div class="faq-answer" style="display:none;">
+          <p>Check out our guide to best dog treats that are tasty yet healthy for your pup.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">What are the most popular cat accessories?</button>
+        <div class="faq-answer" style="display:none;">
+          <p>Explore our list of most popular cat accessories loved by cat owners worldwide.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Smooth Scroll + Highlight Script -->
+  <script>
+    document.querySelectorAll('.faqs a').forEach(link => {
+      link.addEventListener('click', function(e) {
+        const targetId = this.getAttribute('href').substring(1);
+        const target = document.getElementById(targetId);
+        if (target) {
+          e.preventDefault();
+          target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          target.classList.add('highlighted');
+          setTimeout(() => target.classList.remove('highlighted'), 1500);
+        }
+      });
+    });
+  </script>
+
+  <!-- FAQ Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is the best dog food for sensitive stomachs?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Check our guide on best dog food for sensitive stomachs with top vet-approved options."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which toys are best for cats?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We list the best cat toys to keep your cat active, entertained, and healthy."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the safest hamster cage setup?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "See our guide on best hamster cages highlighting safe and easy-to-clean cages."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How can I calculate my dog’s age in human years?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "See our dog age in human years guide to instantly convert dog years into human years."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the best food for senior cats?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "See our recommendations for the best senior cat food to keep older cats healthy."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Are there toys suitable for small dogs?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Check our guide on best toys for small dogs that are safe, durable, and fun."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What should I feed my hamster for a balanced diet?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Read our article on best hamster food listing safe pellets, seeds, and snacks."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I choose the right pet accessories?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "See our list of essential pet toys & accessories for dogs, cats, and small pets."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which treats are healthiest for dogs?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Check our best dog treats guide for tasty yet healthy snacks."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What are the most popular cat accessories?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Explore our list of most popular cat accessories loved by cat owners."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <!-- Related Calculators -->
+  <section class="related-calculators">
+    <h2>Related Calculators</h2>
+    <div class="related-links">
+      <a href="/age-calculator/">Age Calculator</a>
+      <a href="/bmi-health-calculator/">BMI Health Calculator</a>
+      <a href="/calorie-calculator/">Calorie Calculator</a>
+      <a href="/ti84-calculator/Index.html">TI 84 Calculator</a>
+    </div>
+  </section>
 
   <!-- Footer -->
   <footer>
-  <p>&copy; 2025 MyCalculatorPal. All rights reserved.</p>
-  <nav>
-    <a href="https://mycalculatorpal.com/contact.html">Contact</a> |
-    <a href="https://mycalculatorpal.com/privacy.html">Privacy Policy</a> |
-    <a href="https://mycalculatorpal.com/terms.html">Terms & Conditions</a>
-  </nav>
-</footer>
+    <p>&copy; 2025 MyCalculatorPal. All rights reserved.</p>
+    <nav>
+      <a href="https://mycalculatorpal.com/contact.html">Contact</a> |
+      <a href="https://mycalculatorpal.com/privacy.html">Privacy Policy</a> |
+      <a href="https://mycalculatorpal.com/terms.html">Terms & Conditions</a>
+    </nav>
+  </footer>
 
-</div> <!-- end page-content -->
+</div>
 
 <!-- Spinner Style -->
 <style>
@@ -1065,7 +907,6 @@ footer nav a:hover {
 </style>
 
 <style>
-  /* Smooth transition for all elements */
   body, body * {
     transition: background-color 0.3s ease, color 0.3s ease;
   }
@@ -1090,7 +931,6 @@ footer nav a:hover {
     color: #ffffff;
   }
 
-  /* Keep calculator inner cards glowing */
   body.dark-mode .calc-inputs,
   body.dark-mode .calc-results {
     background: rgba(10, 10, 10, 0.9) !important;
@@ -1101,7 +941,6 @@ footer nav a:hover {
     padding: 24px !important;
   }
 
-  /* Remove outer full-width card effect */
   body.dark-mode .calculator {
     background: transparent !important;
     box-shadow: none !important;
@@ -1110,7 +949,6 @@ footer nav a:hover {
     margin-top: 0 !important;
   }
 
-  /* Texts */
   body.dark-mode h1,
   body.dark-mode h2,
   body.dark-mode h3,
@@ -1123,7 +961,6 @@ footer nav a:hover {
     color: #b57fff;
   }
 
-  /* Buttons */
   body.dark-mode button,
   body.dark-mode .btn,
   body.dark-mode a.button,
@@ -1139,7 +976,6 @@ footer nav a:hover {
     box-shadow: 0 0 35px rgba(155, 93, 229, 0.4);
   }
 
-  /* Toggle Button */
   .dark-toggle {
     cursor: pointer;
     border: none;
@@ -1158,7 +994,6 @@ footer nav a:hover {
     box-shadow: 0 0 30px rgba(155, 93, 229, 0.6);
   }
 
-  /* Match header gradient */
   body.dark-mode .dark-toggle {
     background: linear-gradient(90deg, #0a0a0a, #1b1b1b) !important;
     color: #ffffff !important;
@@ -1170,7 +1005,6 @@ footer nav a:hover {
     box-shadow: 0 0 28px rgba(255, 255, 255, 0.18) !important;
   }
 
-  /* Related Calculators Buttons */
   body.dark-mode .related-links a {
     background: linear-gradient(135deg, #9b5de5, #7a3dc0) !important;
     color: #fff !important;
@@ -1182,9 +1016,8 @@ footer nav a:hover {
   body.dark-mode .related-links a:hover {
     box-shadow: 0 0 35px rgba(155, 93, 229, 0.4);
     transform: translateY(-2px);
- }
+  }
 
-  /* Toggle Strong Override */
   #darkModeToggle.dark-toggle,
   #darkModeToggleMobile.dark-toggle,
   body.dark-mode #darkModeToggle.dark-toggle,
@@ -1197,7 +1030,6 @@ footer nav a:hover {
     border: 50px solid rgba(255,255,255,0.04) !important;
   }
 
-  /* FAQ Fix: make open sections dark */
   body.dark-mode details,
   body.dark-mode details[open] {
     background: rgba(10, 10, 10, 0.95) !important;
@@ -1212,7 +1044,6 @@ footer nav a:hover {
     color: #b57fff !important;
   }
 
-  /* Calculate button consistent with related links */
   body.dark-mode .calculate-btn {
     background: linear-gradient(135deg, #9b5de5, #7a3dc0);
     color: #fff;
@@ -1222,11 +1053,10 @@ footer nav a:hover {
   }
 
   body.dark-mode .calculate-btn:hover {
-   box-shadow: 0 0 35px rgba(155, 93, 229, 0.4);
-   transform: translateY(-2px);
-}
+    box-shadow: 0 0 35px rgba(155, 93, 229, 0.4);
+    transform: translateY(-2px);
+  }
 
-  /* Input Fields */
   body.dark-mode .calc-inputs .input-field,
   body.dark-mode input[type="date"],
   body.dark-mode input[type="number"],
@@ -1236,7 +1066,6 @@ footer nav a:hover {
     border: 1px solid rgba(255, 255, 255, 0.12);
   }
 
-  /* Result Paragraph Styling */
   body.dark-mode .calc-results p {
     background: rgba(255, 255, 255, 0.03);
     color: #e6e6e6;
@@ -1247,123 +1076,103 @@ footer nav a:hover {
     margin: 8px 0;
   }
 
-  /* Responsive toggle spacing */
-  @media (min-width: 680px) { #darkModeToggle { margin-right: 12px; } }
-  @media (max-width: 679px) { #darkModeToggleMobile { margin-left: 12px; } }
-
- /* 🌙 Dark Mode Styles for FAQs */
-body.dark-mode .faqs {
-  background: rgba(10, 10, 10, 0.9);
-  box-shadow: 0 0 36px rgba(155, 93, 229, 0.14); /* purple glow to match calculator */
-  border: 1px solid rgba(155, 93, 229, 0.12);
-}
-
-body.dark-mode .faq-question {
-  background: rgba(10, 10, 10, 0.75);
-  color: #ffffff;
-  box-shadow: 0 2px 5px rgba(0,0,0,0.4);
-}
-
-body.dark-mode .faq-question:hover {
-  background: rgba(155, 93, 229, 0.08);
-}
-
-body.dark-mode .faq-answer {
-  background: rgba(10, 10, 10, 0.85);
-  color: #e0e0e0;
-  border-left: 3px solid rgba(155, 93, 229, 0.6); /* purple accent for consistency */
-}
-
-/* Hide mobile toggle on desktop (width ≥ 680px) */
-@media (min-width: 680px) {
-  #darkModeToggleMobile {
-    display: none !important;
+  @media (min-width: 680px) {
+    #darkModeToggle { margin-right: 12px; }
   }
-}
 
-/* Hide desktop toggle on mobile (width < 680px) */
-@media (max-width: 679px) {
-  #darkModeToggle {
-    display: none !important;
+  @media (max-width: 679px) {
+    #darkModeToggleMobile { margin-left: 12px; }
   }
-}
 
-/* Make calculator labels white in dark mode */
-body.dark-mode .calc-inputs label {
-  color: #ffffff !important;
-}
+  body.dark-mode .faqs {
+    background: rgba(10, 10, 10, 0.9);
+    box-shadow: 0 0 36px rgba(155, 93, 229, 0.14);
+    border: 1px solid rgba(155, 93, 229, 0.12);
+  }
 
-/* Make select placeholder text white */
-body.dark-mode .calc-inputs select option:first-child {
-  color: #ffffff !important;
-}
+  body.dark-mode .faq-question {
+    background: rgba(10, 10, 10, 0.75);
+    color: #ffffff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.4);
+  }
 
-/* Make input placeholders white */
-body.dark-mode .calc-inputs input::placeholder {
-  color: #ffffff !important;
-  opacity: 1; /* ensures full brightness */
-}
+  body.dark-mode .faq-question:hover {
+    background: rgba(155, 93, 229, 0.08);
+  }
 
-/* Dark mode for animal select dropdown */
-body.dark-mode .calc-inputs select {
-  background-color: rgba(10, 10, 10, 0.95); /* dark background */
-  color: #ffffff; /* white text */
-  border: 1px solid rgba(155, 93, 229, 0.4); /* subtle border */
-  border-radius: 8px;
-  padding: 6px 10px;
-  box-shadow: 0 0 12px rgba(155, 93, 229, 0.1);
-}
+  body.dark-mode .faq-answer {
+    background: rgba(10, 10, 10, 0.85);
+    color: #e0e0e0;
+    border-left: 3px solid rgba(155, 93, 229, 0.6);
+  }
 
-/* Optional: dark mode for options when dropdown is open (some browsers) */
-body.dark-mode .calc-inputs select option {
-  background-color: #0a0a0a;
-  color: #ffffff;
-}
+  @media (min-width: 680px) {
+    #darkModeToggleMobile {
+      display: none !important;
+    }
+  }
 
-/* Dark mode for shop buttons */
-body.dark-mode a.shop-btn {
-  background: linear-gradient(135deg, #9b5de5, #7a3dc0); /* purple gradient */
-  color: #FFF; /* white text */
-  box-shadow: 0 0 25px rgba(155, 93, 229, 0.25);
-  border: none;
-  padding: 10px 18px;
-  border-radius: 8px;
-  display: inline-block;
-  text-decoration: none;
-  transition: all 0.3s ease;
-}
+  @media (max-width: 679px) {
+    #darkModeToggle {
+      display: none !important;
+    }
+  }
 
-body.dark-mode a.shop-btn:hover {
-  box-shadow: 0 0 35px rgba(155, 93, 229, 0.4);
-  transform: translateY(-2px);
-}
+  body.dark-mode .calc-inputs label {
+    color: #ffffff !important;
+  }
+
+  body.dark-mode .calc-inputs select option:first-child {
+    color: #ffffff !important;
+  }
+
+  body.dark-mode .calc-inputs input::placeholder {
+    color: #ffffff !important;
+    opacity: 1;
+  }
+
+  body.dark-mode .calc-inputs select {
+    background-color: rgba(10, 10, 10, 0.95);
+    color: #ffffff;
+    border: 1px solid rgba(155, 93, 229, 0.4);
+    border-radius: 8px;
+    padding: 6px 10px;
+    box-shadow: 0 0 12px rgba(155, 93, 229, 0.1);
+  }
+
+  body.dark-mode .calc-inputs select option {
+    background-color: #0a0a0a;
+    color: #ffffff;
+  }
 </style>
-  
+
 <script>
 const calculateBtn = document.getElementById('calculateBtn');
 const resultsDiv = document.getElementById('results');
-const spinner = document.getElementById('spinner'); // optional
+const spinner = document.getElementById('spinner');
 
-// Realistic animal age calculation functions
 const animalAgeFunctions = {
   dog: (age) => {
     if (age <= 0) return 0;
     if (age === 1) return 15;
     if (age === 2) return 24;
-    return 24 + (age - 2) * 5; // Each year after 2 adds ~5 human years
+    return 24 + (age - 2) * 5;
   },
+
   cat: (age) => {
     if (age <= 0) return 0;
     if (age === 1) return 15;
     if (age === 2) return 24;
-    return 24 + (age - 2) * 4; // Each year after 2 adds ~4 human years
+    return 24 + (age - 2) * 4;
   },
-  rabbit: (age) => age * 8, // rough approximation
+
+  rabbit: (age) => age * 8,
   horse: (age) => age * 3,
   snake: (age) => age * 4,
   parrot: (age) => age * 5,
   hamster: (age) => age * 25,
   fish: (age) => age * 5,
+
   birds: (age) => {
     if (age <= 0) return 0;
     if (age === 1) return 10;
@@ -1391,13 +1200,11 @@ calculateBtn.addEventListener('click', () => {
     if (spinner) spinner.style.display = 'none';
     resultsDiv.style.display = 'block';
 
-    // Convert dropdown value to proper name for display
     let animalDisplay = animalSelect.options[animalSelect.selectedIndex].text;
 
     document.getElementById('animalAge').textContent =
       `Your ${animalDisplay} is approximately ${humanEquivalent} human years old.`;
 
-    // Comparison if user age is provided
     if (!isNaN(userAge) && userAge > 0) {
       if (humanEquivalent > userAge) {
         document.getElementById('comparison').textContent =
@@ -1413,10 +1220,10 @@ calculateBtn.addEventListener('click', () => {
       document.getElementById('comparison').textContent = "";
     }
 
-    // Equivalent time lived
     const totalMonths = Math.round(humanEquivalent * 12);
     const totalWeeks = Math.round(humanEquivalent * 52);
     const totalDays = Math.round(humanEquivalent * 365);
+
     document.getElementById('lived').textContent =
       `Equivalent time lived: ${totalMonths} months, ${totalWeeks} weeks, ${totalDays} days.`;
 
@@ -1425,6 +1232,7 @@ calculateBtn.addEventListener('click', () => {
 
 // FAQ toggle
 const faqQuestions = document.querySelectorAll('.faq-question');
+
 faqQuestions.forEach(q => {
   q.addEventListener('click', () => {
     const answer = q.nextElementSibling;
@@ -1435,6 +1243,7 @@ faqQuestions.forEach(q => {
 // Hamburger toggle
 const hamburger = document.getElementById('hamburger');
 const navMenu = document.getElementById('nav-menu');
+
 hamburger.addEventListener('click', () => {
   navMenu.classList.toggle('active');
 });
@@ -1455,14 +1264,15 @@ hamburger.addEventListener('click', () => {
   function toggleDarkMode() {
     body.classList.toggle('dark-mode');
     const isDark = body.classList.contains('dark-mode');
+
     if (toggleDesktop) toggleDesktop.textContent = isDark ? '☀️' : '🌙';
     if (toggleMobile) toggleMobile.textContent = isDark ? '☀️' : '🌙';
+
     localStorage.setItem('dark-mode', isDark);
     syncToggleColors();
   }
 
   function syncToggleColors() {
-    // Header gradient stays same in both modes
     const headerGrad = 'transparent';
 
     const tD = document.getElementById('darkModeToggle');
@@ -1488,6 +1298,6 @@ hamburger.addEventListener('click', () => {
   if (toggleDesktop) toggleDesktop.addEventListener('click', toggleDarkMode);
   if (toggleMobile) toggleMobile.addEventListener('click', toggleDarkMode);
 </script>
-  
+
 </body>
 </html>
